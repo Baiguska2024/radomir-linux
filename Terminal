@@ -1,0 +1,155 @@
+To run a command as administrator (user "root"), use "sudo <command>".
+See "man sudo_root" for details.
+
+vboxuser@ubuntu:~$ ls
+'cdradomir mitev'   Documents   Music      Public  'radomir mitev'   Templates
+ Desktop            Downloads   Pictures   rado     snap             Videos
+vboxuser@ubuntu:~$ cd Documents
+vboxuser@ubuntu:~/Documents$ cd
+vboxuser@ubuntu:~$ mkdir  "radomir"
+vboxuser@ubuntu:~$ cd "radomir"
+vboxuser@ubuntu:~/radomir$ cd
+vboxuser@ubuntu:~$ cd Documents
+vboxuser@ubuntu:~/Documents$ mkdir BradPit
+vboxuser@ubuntu:~/Documents$ mkdir DwayneJohnson
+vboxuser@ubuntu:~/Documents$ mkdir Russel Crow
+vboxuser@ubuntu:~/Documents$ mkdir Johny Depp
+vboxuser@ubuntu:~/Documents$ cd BradPit
+vboxuser@ubuntu:~/Documents/BradPit$ cat > Boen Klub
+cat: Klub: No such file or directory
+vboxuser@ubuntu:~/Documents/BradPit$ cat > FightClub
+Boen Klub - Brad Pit
+
+Boq mejdu Brad Pit i govoritelq
+vboxuser@ubuntu:~/Documents/BradPit$ cd --
+vboxuser@ubuntu:~$ cd DwayneJohnson
+bash: cd: DwayneJohnson: No such file or directory
+vboxuser@ubuntu:~$ cd --
+vboxuser@ubuntu:~$ cd Documents
+vboxuser@ubuntu:~/Documents$ cd DwayneJohnson
+vboxuser@ubuntu:~/Documents/DwayneJohnson$ cat > BurziIQrostni
+Boq sreshtu Torreto
+
+Dwayne jonsun - burzi i qrostni
+vboxuser@ubuntu:~/Documents/DwayneJohnson$ cd --
+vboxuser@ubuntu:~$ cd Documents
+vboxuser@ubuntu:~/Documents$ ls
+BradPit  Crow  Depp  DwayneJohnson  Johny  Russel
+vboxuser@ubuntu:~/Documents$ sudo apt install curl
+
+sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
+
+sudo curl -fsSLo /etc/apt/sources.list.d/brave-browser-release.sources https://brave-browser-apt-release.s3.brave.com/brave-browser.sources
+
+sudo apt update
+
+sudo apt install brave-browser
+[sudo] password for vboxuser: 
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following NEW packages will be installed:
+  curl
+0 upgraded, 1 newly installed, 0 to remove and 80 not upgraded.
+Need to get 226 kB of archives.
+After this operation, 534 kB of additional disk space will be used.
+Get:1 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 curl amd64 8.5.0-2ubuntu10.6 [226 kB]
+Fetched 226 kB in 0s (1,501 kB/s)
+Selecting previously unselected package curl.
+(Reading database ... 150389 files and directories currently installed.)
+Preparing to unpack .../curl_8.5.0-2ubuntu10.6_amd64.deb ...
+Unpacking curl (8.5.0-2ubuntu10.6) ...
+Setting up curl (8.5.0-2ubuntu10.6) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Hit:1 http://bg.archive.ubuntu.com/ubuntu noble InRelease
+Get:2 http://bg.archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]     
+Get:3 http://bg.archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]   
+Get:4 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]      
+Get:5 https://brave-browser-apt-release.s3.brave.com stable InRelease [7,547 B]
+Get:6 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 Packages [1,619 kB]
+Get:7 http://bg.archive.ubuntu.com/ubuntu noble-updates/main Translation-en [303 kB]
+Get:8 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [175 kB]
+Get:9 http://bg.archive.ubuntu.com/ubuntu noble-updates/main amd64 c-n-f Metadata [15.7 kB]
+Get:10 http://bg.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Packages [2,307 kB]
+Get:11 https://brave-browser-apt-release.s3.brave.com stable/main amd64 Packages [25.5 kB]
+Get:12 https://brave-browser-apt-release.s3.brave.com stable/main arm64 Packages [25.3 kB]
+Get:13 http://bg.archive.ubuntu.com/ubuntu noble-updates/restricted Translation-en [526 kB]
+Get:14 http://bg.archive.ubuntu.com/ubuntu noble-updates/restricted amd64 Components [212 B]
+Get:15 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages [1,500 kB]
+Get:16 http://security.ubuntu.com/ubuntu noble-security/main amd64 Packages [1,317 kB]
+Get:17 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe Translation-en [304 kB]
+Get:18 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [378 kB]
+Get:19 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe amd64 c-n-f Metadata [31.4 kB]
+Get:20 http://bg.archive.ubuntu.com/ubuntu noble-updates/multiverse Translation-en [5,808 B]
+Get:21 http://bg.archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+Get:22 http://bg.archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [7,148 B]
+Get:23 http://bg.archive.ubuntu.com/ubuntu noble-backports/restricted amd64 Components [212 B]
+Get:24 http://bg.archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [11.0 kB]
+Get:25 http://bg.archive.ubuntu.com/ubuntu noble-backports/multiverse amd64 Components [212 B]
+Get:26 http://security.ubuntu.com/ubuntu noble-security/main Translation-en [216 kB]
+Get:27 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [21.5 kB]
+Get:28 http://security.ubuntu.com/ubuntu noble-security/main amd64 c-n-f Metadata [9,448 B]
+Get:29 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Packages [2,153 kB]
+Get:30 http://security.ubuntu.com/ubuntu noble-security/restricted Translation-en [490 kB]
+Get:31 http://security.ubuntu.com/ubuntu noble-security/restricted amd64 Components [212 B]
+Get:32 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages [909 kB]
+Get:33 http://security.ubuntu.com/ubuntu noble-security/universe Translation-en [205 kB]
+Get:34 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [52.2 kB]
+Get:35 http://security.ubuntu.com/ubuntu noble-security/universe amd64 c-n-f Metadata [19.4 kB]
+Get:36 http://security.ubuntu.com/ubuntu noble-security/multiverse Translation-en [5,956 B]
+Get:37 http://security.ubuntu.com/ubuntu noble-security/multiverse amd64 Components [208 B]
+Fetched 13.0 MB in 5s (2,626 kB/s)                                      
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+130 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  brave-keyring
+The following NEW packages will be installed:
+  brave-browser brave-keyring
+0 upgraded, 2 newly installed, 0 to remove and 130 not upgraded.
+Need to get 126 MB of archives.
+After this operation, 422 MB of additional disk space will be used.
+Do you want to continue? [Y/n] y
+Get:1 https://brave-browser-apt-release.s3.brave.com stable/main amd64 brave-keyring all 1.19 [8,116 B]
+Get:2 https://brave-browser-apt-release.s3.brave.com stable/main amd64 brave-browser amd64 1.84.141 [126 MB]
+Fetched 126 MB in 38s (3,309 kB/s)                                             
+Selecting previously unselected package brave-keyring.
+(Reading database ... 150396 files and directories currently installed.)
+Preparing to unpack .../brave-keyring_1.19_all.deb ...
+Unpacking brave-keyring (1.19) ...
+Selecting previously unselected package brave-browser.
+Preparing to unpack .../brave-browser_1.84.141_amd64.deb ...
+Unpacking brave-browser (1.84.141) ...
+Setting up brave-keyring (1.19) ...
+Setting up brave-browser (1.84.141) ...
+update-alternatives: using /usr/bin/brave-browser-stable to provide /usr/bin/x-w
+ww-browser (x-www-browser) in auto mode
+update-alternatives: using /usr/bin/brave-browser-stable to provide /usr/bin/gno
+me-www-browser (gnome-www-browser) in auto mode
+update-alternatives: using /usr/bin/brave-browser-stable to provide /usr/bin/bra
+ve-browser (brave-browser) in auto mode
+Processing triggers for gnome-menus (3.36.0-1.1ubuntu3) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for desktop-file-utils (0.27-2build1) ...
+vboxuser@ubuntu:~/Documents$ ls
+BradPit  Crow  Depp  DwayneJohnson  Johny  Russel
+vboxuser@ubuntu:~/Documents$ cd Russel
+vboxuser@ubuntu:~/Documents/Russel$  cat > Gladiator
+Ne sum gledal filma	
+vboxuser@ubuntu:~/Documents/Russel$ cd --
+vboxuser@ubuntu:~$ cd Documents
+vboxuser@ubuntu:~/Documents$ cd Johny
+vboxuser@ubuntu:~/Documents/Johny$ cat > Johny
+Joni Dep - Caribski Pirati
+bitkata s mechove mejdu Jack i Barbossa
+vboxuser@ubuntu:~/Documents/Johny$ cd --
+vboxuser@ubuntu:~$ cd Documents
+vboxuser@ubuntu:~/Documents$ mkdir Arduino
+vboxuser@ubuntu:~/Documents$ ls
+Arduino  BradPit  DwayneJohnson  Johny  Russel
+vboxuser@ubuntu:~/Documents$ 
+
